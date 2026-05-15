@@ -8,14 +8,21 @@ reg [3:0] ALU_Sel;
 
 wire [31:0] ALU_Out;
 wire Zero;
+wire Carry;
+wire Overflow;
+wire Negative;
 
-alu uut (
+alu #(.WIDTH(32)) uut (
     .A(A),
     .B(B),
     .ALU_Sel(ALU_Sel),
     .ALU_Out(ALU_Out),
+    .Carry(Carry),
+    .Overflow(Overflow),
+    .Negative(Negative),
     .Zero(Zero)
 );
+
 
 initial begin
     $dumpfile("waveforms/alu.vcd");

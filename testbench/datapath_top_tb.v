@@ -9,6 +9,9 @@ reg [3:0] ALU_Sel;
 
 wire [31:0] ALU_Out;
 wire Zero;
+wire Carry;
+wire Overflow;
+wire Negative;
 
 datapath_top uut (
     .clk(clk),
@@ -20,6 +23,9 @@ datapath_top uut (
     .write_data(write_data),
     .ALU_Sel(ALU_Sel),
     .ALU_Out(ALU_Out),
+    .Carry(Carry),
+    .Overflow(Overflow),
+    .Negative(Negative),
     .Zero(Zero)
 );
 

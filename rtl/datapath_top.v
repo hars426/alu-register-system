@@ -11,6 +11,9 @@ module datapath_top (
     input [3:0] ALU_Sel,
 
     output [31:0] ALU_Out,
+    output Carry,
+    output Overflow,
+    output Negative,
     output Zero
 );
 
@@ -29,12 +32,16 @@ register_file rf (
     .read_data2(read_data2)
 );
 
-alu alu_unit (
+alu #(.WIDTH(32)) alu_unit (
     .A(read_data1),
     .B(read_data2),
     .ALU_Sel(ALU_Sel),
     .ALU_Out(ALU_Out),
+    .Carry(Carry),
+    .Overflow(Overflow),
+    .Negative(Negative),
     .Zero(Zero)
 );
+
 
 endmodule

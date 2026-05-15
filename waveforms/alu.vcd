@@ -1,5 +1,5 @@
 $date
-	Fri May 15 07:56:28 2026
+	Fri May 15 08:45:29 2026
 $end
 $version
 	Icarus Verilog
@@ -9,91 +9,106 @@ $timescale
 $end
 $scope module alu_tb $end
 $var wire 1 ! Zero $end
-$var wire 32 " ALU_Out [31:0] $end
-$var reg 32 # A [31:0] $end
-$var reg 4 $ ALU_Sel [3:0] $end
-$var reg 32 % B [31:0] $end
+$var wire 1 " Overflow $end
+$var wire 1 # Negative $end
+$var wire 1 $ Carry $end
+$var wire 32 % ALU_Out [31:0] $end
+$var reg 32 & A [31:0] $end
+$var reg 4 ' ALU_Sel [3:0] $end
+$var reg 32 ( B [31:0] $end
 $scope module uut $end
-$var wire 32 & A [31:0] $end
-$var wire 4 ' ALU_Sel [3:0] $end
-$var wire 32 ( B [31:0] $end
+$var wire 32 ) A [31:0] $end
+$var wire 4 * ALU_Sel [3:0] $end
+$var wire 32 + B [31:0] $end
 $var wire 1 ! Zero $end
-$var reg 32 ) ALU_Out [31:0] $end
+$var wire 1 # Negative $end
+$var parameter 32 , WIDTH $end
+$var reg 32 - ALU_Out [31:0] $end
+$var reg 1 $ Carry $end
+$var reg 1 " Overflow $end
+$var reg 33 . temp_result [32:0] $end
 $upscope $end
 $upscope $end
 $enddefinitions $end
 $comment Show the parameter values. $end
 $dumpall
+b100000 ,
 $end
 #0
 $dumpvars
-b1111 )
+b1111 .
+b1111 -
+b101 +
+b0 *
+b1010 )
 b101 (
 b0 '
 b1010 &
-b101 %
-b0 $
-b1010 #
-b1111 "
+b1111 %
+0$
+0#
+0"
 0!
 $end
 #10000
-b1100 "
-b1100 )
-b1 $
+b1100 %
+b1100 -
+b1100 .
 b1 '
-b1000 %
+b1 *
 b1000 (
-b10100 #
+b1000 +
 b10100 &
+b10100 )
 #20000
-b111 "
-b111 )
-b10 $
-b10 '
 b111 %
+b111 -
+b0 .
+b10 '
+b10 *
 b111 (
-b1111 #
+b111 +
 b1111 &
+b1111 )
 #30000
-b1110 "
-b1110 )
-b11 $
+b1110 %
+b1110 -
 b11 '
-b100 %
+b11 *
 b100 (
-b1010 #
+b100 +
 b1010 &
+b1010 )
 #40000
-b110 "
-b110 )
-b100 $
+b110 %
+b110 -
 b100 '
-b1010 %
+b100 *
 b1010 (
-b1100 #
+b1010 +
 b1100 &
+b1100 )
 #50000
-b101 $
 b101 '
-b0 %
+b101 *
 b0 (
-b11 #
+b0 +
 b11 &
+b11 )
 #60000
-b1000 "
-b1000 )
-b110 $
+b1000 %
+b1000 -
 b110 '
-b10000 #
+b110 *
 b10000 &
+b10000 )
 #70000
-b1 "
-b1 )
-b111 $
+b1 %
+b1 -
 b111 '
-b1010 %
+b111 *
 b1010 (
-b101 #
+b1010 +
 b101 &
+b101 )
 #80000
